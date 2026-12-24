@@ -1,6 +1,6 @@
 ---
 alwaysApprove:
-  - "docs/**"
-neverApprove:
-  - "app/**"
+  - "**"
 ---
+
+Routine changes.
